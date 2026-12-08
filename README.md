@@ -31,3 +31,6 @@ Tests: `node test-engine.cjs` und `node test-rewards.cjs`. Echte Android-Install
 ## v0.4 – Musik und saisonale Atmosphäre
 - Eigenständige Web-Audio-Chiptune-Bearbeitung der traditionellen Melodie Korobeiniki (kein Original-ROM oder Original-Audio). Musik startet mit dem Spiel und stoppt bei Pause, Dialogen und App-Wechsel. Lautstärke und Soundeffekte getrennt einstellbar.
 - Saisonale Hintergrundeffekte, Geschenk-Einblendung und Unterstützung für reduzierte Bewegung. Offline-Cache aktualisiert. Gemeinsame Rekorde und Spielsteuerung unverändert.
+
+## v0.4.1
+Sanfte, abwechslungsreiche Hintergrundmusik mit gelegentlichem Korobeiniki-Motiv, Ruhepausen und weicheren Klangfarben. Haptik bei Bewegung, Drehung, Setzen und Reihen; separater Vibrationstest (auch bei ausgeschalteter Spielvibration). Browser und Android können Vibration unterdrücken.
