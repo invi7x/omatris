@@ -19,3 +19,11 @@ Spiel, zwei Geschwindigkeitsprofile, 40 Auszeichnungen, 15 Platzhalter-Erinnerun
 
 ## Test
 `node test-engine.cjs` prüft Kollisionen, vier Reihen, Punkte, Level, Spielstand und Game Over. `node test-rewards.cjs` prüft einmalige Meldungen, Neustart, wartende Meldungen, Migration und Medienvalidierung. Browser-End-to-End-Test war durch eine Umgebungssperre nicht möglich. Import, Audio, Download und Offline-Installation auf Android prüfen. JavaScript-Syntax: `node --check app.js` und `node --check sw.js`.
+
+## Version 0.3 – Einheitliches Belohnungssystem
+
+Die 40 Auszeichnungen sind jetzt die einzigen Freischaltziele. In der Werkstatt (fünfmal auf die Fußzeile tippen) kann jede Auszeichnung optional einen Titel, Text, ein Foto und/oder Audio erhalten. Das Geschenksymbol kennzeichnet konfigurierte Ziele. Im Album erscheinen nur konfigurierte Ziele; bereits erreichte Ziele sind sofort zugänglich. Neue gewöhnliche Auszeichnungen erscheinen als kurze Meldung, persönliche Belohnungen als Dialog. Entfernen einer Belohnung erfordert anschließend Speichern.
+
+Die 15 früheren Erinnerungen werden anhand ihrer Zielbedingungen automatisch zugeordnet. Spielstände, Rekorde und bereits angezeigte Freischaltungen werden übernommen. Alte Geschenk- und Backup-Dateien (Format 1) bleiben importierbar; neue Exporte nutzen Format 2. Vor dem Update empfiehlt sich ein vollständiges Backup aus Version 0.2. Keine privaten Dateien in GitHub hochladen.
+
+Tests: `node test-engine.cjs` und `node test-rewards.cjs`. Echte Android-Installation, Medienimport und Dialogbedienung sind noch praktisch zu prüfen. Saisonale Animationen und Musik sind nicht Teil dieses Updates.
