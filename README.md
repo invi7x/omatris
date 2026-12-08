@@ -1,0 +1,21 @@
+# OMATRIS 0.1 – Christmas Edition 2026
+Ein eigenständiges Block-Puzzlespiel für Android, ohne externe Bibliotheken, Tracking oder Server-Datenbank.
+
+## GitHub Pages
+1. Neues Repository `omatris` erstellen (Public bei GitHub Free).
+2. Alle Dateien aus diesem ZIP direkt in das Hauptverzeichnis hochladen, nicht in einen Unterordner.
+3. Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save.
+4. Die dort angezeigte HTTPS-Adresse in Chrome auf Android öffnen. Im Menü „Zum Startbildschirm hinzufügen“ / „App installieren“ wählen.
+5. Nach dem ersten vollständigen Laden kann die App über den Service Worker offline laufen. Test: Flugmodus einschalten und App erneut öffnen.
+
+## Steuerung
+Große Touch-Tasten: links/rechts, schneller abwärts, drehen, sofort fallen. Halten wiederholt die Richtung. Retro: Steuerkreuz-Layout. Gesten: horizontal verschieben, tippen zum Drehen, nach unten wischen. Tastatur: Pfeile, Leertaste, P.
+
+## Daten
+Spielstände, Einstellungen, 15 Erinnerungsfreischaltungen und Statistik werden in localStorage gespeichert. Browserdaten löschen entfernt auch den Fortschritt. Kein automatischer Cloud-Sync. Keine Familienfotos öffentlich hochladen. Der lokale Foto-/Audio-Import und Backups folgen in einer späteren Version.
+
+## Version 0.1
+Spiel, zwei Geschwindigkeitsprofile, 40 Auszeichnungen, 15 Platzhalter-Erinnerungen, Top 10, zwei Farbdesigns und saisonale Textgrüße (21.9., 24.–26.12., 31.12.–1.1., Karfreitag bis Ostermontag). Saisonale Animationen, Musik und Medienverwaltung folgen. Rotationssystem mit einfachen Wandkorrekturen, keine exakte Game-Boy-Emulation. Abgebrochene Spiele zählen nicht als abgeschlossen. Statistiken gelten über beide Modi hinweg; Pause zählt nicht zur aktiven Spielzeit.
+
+## Test
+`node test-engine.cjs` prüft Kollisionen, vier Reihen, Punkte, Level, Spielstand und Game Over. Browser- und Offline-Installation müssen auf Android geprüft werden. JavaScript-Syntax: `node --check app.js` und `node --check sw.js`.
