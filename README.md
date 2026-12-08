@@ -1,4 +1,4 @@
-# OMATRIS 0.1 – Christmas Edition 2026
+# OMATRIS 0.1.1 – Christmas Edition 2026
 Ein eigenständiges Block-Puzzlespiel für Android, ohne externe Bibliotheken, Tracking oder Server-Datenbank.
 
 ## GitHub Pages
@@ -9,7 +9,7 @@ Ein eigenständiges Block-Puzzlespiel für Android, ohne externe Bibliotheken, T
 5. Nach dem ersten vollständigen Laden kann die App über den Service Worker offline laufen. Test: Flugmodus einschalten und App erneut öffnen.
 
 ## Steuerung
-Große Touch-Tasten: links/rechts, schneller abwärts, drehen, sofort fallen. Halten wiederholt die Richtung. Retro: Steuerkreuz-Layout. Gesten: horizontal verschieben, tippen zum Drehen, nach unten wischen. Tastatur: Pfeile, Leertaste, P.
+Große Touch-Tasten: links/rechts, drehen und Fallen lassen (gedrückt halten für schnelles Absenken). Retro: zwei Richtungstasten und runde Drehtaste. Kein separater Abwärtspfeil. Pull-to-Refresh-Sperre im Spiel. Gesten: horizontal verschieben, tippen zum Drehen, nach unten wischen. Tastatur: Pfeile, Leertaste, P.
 
 ## Daten
 Spielstände, Einstellungen, 15 Erinnerungsfreischaltungen und Statistik werden in localStorage gespeichert. Browserdaten löschen entfernt auch den Fortschritt. Kein automatischer Cloud-Sync. Keine Familienfotos öffentlich hochladen. Der lokale Foto-/Audio-Import und Backups folgen in einer späteren Version.
