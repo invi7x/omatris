@@ -27,3 +27,7 @@ Die 40 Auszeichnungen sind jetzt die einzigen Freischaltziele. In der Werkstatt 
 Die 15 früheren Erinnerungen werden anhand ihrer Zielbedingungen automatisch zugeordnet. Spielstände, Rekorde und bereits angezeigte Freischaltungen werden übernommen. Alte Geschenk- und Backup-Dateien (Format 1) bleiben importierbar; neue Exporte nutzen Format 2. Vor dem Update empfiehlt sich ein vollständiges Backup aus Version 0.2. Keine privaten Dateien in GitHub hochladen.
 
 Tests: `node test-engine.cjs` und `node test-rewards.cjs`. Echte Android-Installation, Medienimport und Dialogbedienung sind noch praktisch zu prüfen. Saisonale Animationen und Musik sind nicht Teil dieses Updates.
+
+## v0.4 – Musik und saisonale Atmosphäre
+- Eigenständige Web-Audio-Chiptune-Bearbeitung der traditionellen Melodie Korobeiniki (kein Original-ROM oder Original-Audio). Musik startet mit dem Spiel und stoppt bei Pause, Dialogen und App-Wechsel. Lautstärke und Soundeffekte getrennt einstellbar.
+- Saisonale Hintergrundeffekte, Geschenk-Einblendung und Unterstützung für reduzierte Bewegung. Offline-Cache aktualisiert. Gemeinsame Rekorde und Spielsteuerung unverändert.
