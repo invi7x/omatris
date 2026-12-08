@@ -1,4 +1,4 @@
-# OMATRIS 0.4.2 – Christmas Edition 2026
+# OMATRIS 0.4.3 – Christmas Edition 2026
 Ein eigenständiges Block-Puzzlespiel für Android, ohne externe Bibliotheken, Tracking oder Server-Datenbank.
 
 ## GitHub Pages
@@ -37,3 +37,11 @@ Sanfte, abwechslungsreiche Hintergrundmusik mit gelegentlichem Korobeiniki-Motiv
 
 ## v0.4.2
 Sanfte Musik unverändert; optional dynamische Variante mit moderatem rhythmischem Aufbau ab Level 6, ohne Änderung der Gesamtlautstärke. Vibration entfernt. Das bisherige 30-Minuten-Ziel wird zu 15 Minuten, das bestehende 20-Minuten-Ziel bleibt erhalten. Interne IDs bleiben stabil, damit Fotos, Audio und Fortschritt nicht vertauscht werden. Geschenkexport enthält Medien, nicht den Fortschritt; Import in der installierten App auf dem Zielgerät.
+
+## v0.4.3
+Pause/Weiter und Neu linksbündig mit zusätzlichem Abstand; Textauswahl im Spielbereich deaktiviert. Musik und Spiellogik unverändert.
+
+## v0.4.5
+- Klassisch: 800 ms Start, Faktor 0,90 pro Level, Untergrenze 150 ms. Entspannt bleibt mindestens 35 % langsamer in der Fallzeit.
+- 300 ms Aufliegephase bei natürlichem Fall; Falltaste setzt beim nächsten blockierten Abwärtsschritt. Sichtbare Aufliege- und Setzbestätigung, kurzer Ton bei aktivierten Soundeffekten. Gehaltene Taste endet beim Setzen.
+- Enthält v0.4.4.
