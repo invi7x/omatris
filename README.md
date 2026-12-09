@@ -70,3 +70,6 @@ Werkstatt: zehn schnelle Footer-Tipps, dann Saison- und Musiktest. Anhören spie
 
 ## v0.5.2 – Expertenmodus
 In Einstellungen optional zusätzlich zu Klassisch/Entspannt aktivieren. Erst ab neuer Runde. Alle 180 Sekunden aktiver Spielzeit 1–2 neue Reihen mit je 1–3 zufälligen Lücken. Countdown mit Warnung in den letzten 10 Sekunden. Pausen zählen nicht. Der aktive Stein wird mit dem Stapel angehoben; wenn belegte Reihen oben herausgeschoben würden, endet das Spiel. Keine Gratispunkte für hinzugefügte Reihen. Gemeinsame Erfolge und Highscores, Expert-Kennzeichnung in neuen Rekorden. Timer wird mit dem Spielstand gespeichert.
+
+## v0.5.3 – Geschenkimport
+Vor Dateiauswahl Importmodus wählen (Standard: Zusammenführen). Nichtleere importierte Felder ersetzen bei Zusammenführen entsprechende lokale Felder; Nur ergänzen behält vorhandene Felder; Alles ersetzen übernimmt das Paket exakt. Leere Felder löschen nur bei Alles ersetzen. Individuelle Begrüßungen werden entsprechend bevorzugt; Standardbegrüßungen überschreiben beim Zusammenführen keinen persönlichen Gruß. Vollständige Backups ersetzen weiterhin nach gesonderter Bestätigung auch Fortschritt und Einstellungen. Vor Import ungespeicherte Änderungen speichern. Geschenkimport verändert keine Spielstatistik.
