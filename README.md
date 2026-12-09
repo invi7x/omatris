@@ -22,7 +22,7 @@ Spiel, zwei Geschwindigkeitsprofile, 40 Auszeichnungen, 15 Platzhalter-Erinnerun
 
 ## Version 0.3 – Einheitliches Belohnungssystem
 
-Die 40 Auszeichnungen sind jetzt die einzigen Freischaltziele. In der Werkstatt (fünfmal auf die Fußzeile tippen) kann jede Auszeichnung optional einen Titel, Text, ein Foto und/oder Audio erhalten. Das Geschenksymbol kennzeichnet konfigurierte Ziele. Im Album erscheinen nur konfigurierte Ziele; bereits erreichte Ziele sind sofort zugänglich. Neue gewöhnliche Auszeichnungen erscheinen als kurze Meldung, persönliche Belohnungen als Dialog. Entfernen einer Belohnung erfordert anschließend Speichern.
+Die 40 Auszeichnungen sind jetzt die einzigen Freischaltziele. In der Werkstatt (zehnmal innerhalb von drei Sekunden auf die Fußzeile tippen) kann jede Auszeichnung optional einen Titel, Text, ein Foto und/oder Audio erhalten. Das Geschenksymbol kennzeichnet konfigurierte Ziele. Im Album erscheinen nur konfigurierte Ziele; bereits erreichte Ziele sind sofort zugänglich. Neue gewöhnliche Auszeichnungen erscheinen als kurze Meldung, persönliche Belohnungen als Dialog. Entfernen einer Belohnung erfordert anschließend Speichern.
 
 Die 15 früheren Erinnerungen werden anhand ihrer Zielbedingungen automatisch zugeordnet. Spielstände, Rekorde und bereits angezeigte Freischaltungen werden übernommen. Alte Geschenk- und Backup-Dateien (Format 1) bleiben importierbar; neue Exporte nutzen Format 2. Vor dem Update empfiehlt sich ein vollständiges Backup aus Version 0.2. Keine privaten Dateien in GitHub hochladen.
 
@@ -45,3 +45,8 @@ Pause/Weiter und Neu linksbündig mit zusätzlichem Abstand; Textauswahl im Spie
 - Klassisch: 800 ms Start, Faktor 0,90 pro Level, Untergrenze 150 ms. Entspannt bleibt mindestens 35 % langsamer in der Fallzeit.
 - 300 ms Aufliegephase bei natürlichem Fall; Falltaste setzt beim nächsten blockierten Abwärtsschritt. Sichtbare Aufliege- und Setzbestätigung, kurzer Ton bei aktivierten Soundeffekten. Gehaltene Taste endet beim Setzen.
 - Enthält v0.4.4.
+
+## v0.4.6
+- Tasten: links, drehen, rechts; Falltaste unverändert.
+- Dezente Spielfeldpalette und Level-Leuchte bei Level 5, 10, 15 usw.
+- Werkstatt: 10 schnelle Berührungen in 3 Sekunden, maximal 600 ms zwischen Berührungen.
