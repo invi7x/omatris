@@ -64,3 +64,6 @@ Punkte-Auszeichnungen: 10.000, 40.000, 80.000 und 175.000 Punkte in einer Runde 
 - Persönliche Weihnachtsbegrüßung in der Geschenk-Werkstatt speichern und ansehen. Beim ersten Öffnen nach Update bzw. Geschenkimport erscheint die Begrüßung einmal. Geschenkexport enthält den Text, Backup zusätzlich den Anzeigestatus. Alte Pakete bleiben importierbar (Standardbegrüßung). Fortschrittsreset erhält die Begrüßung.
 - Vier eigenständige saisonale Arrangements: Weihnachten, Geburtstag, Silvester/Neujahr und Ostern. Automatische Datumswahl; saisonale Grüße und Musik gemeinsam abschaltbar. Normale Playlist bleibt unverändert.
 - Kein Familienfinale.
+
+## v0.5.1 – Saison-Test
+Werkstatt: zehn schnelle Footer-Tipps, dann Saison- und Musiktest. Anhören spielt das gewählte Arrangement auch bei deaktivierter Spielmusik; Stop beendet die Vorschau. Simulation aktiviert die saisonale Gestaltung und bei eingeschalteter Spielmusik das Arrangement. Gespielte Runden zählen normal; keine Änderung des Systemdatums. Tatsächliches Datum verwenden oder App neu laden beendet die Simulation. Testmodus wird nicht gespeichert/exportiert.

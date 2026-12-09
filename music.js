@@ -19,4 +19,7 @@ function schedule(){if(!ctx||ctx.state!=='running')return;if(next<ctx.currentTim
 function setVolume(v){volume=Math.max(0,Math.min(1,Number(v)||0));if(gain)gain.gain.setTargetAtTime(volume,ctx.currentTime,.025)}
 function setLevel(l){level=Number(l)||1}function start(v,m='soft',l=1,kind=season){setSeason(kind);style=m==='dynamic'?m:'soft';setLevel(l);setVolume(v);try{if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();gain=ctx.createGain();gain.gain.value=volume;gain.connect(ctx.destination)}ctx.resume().catch(()=>{});if(timer===null){next=ctx.currentTime+.04;timer=setInterval(schedule,35);schedule()}}catch{stop()}}
 function stop(){if(timer!==null){clearInterval(timer);timer=null}for(let o of nodes){try{o.stop()}catch{}}nodes.clear()}
-return {start,stop,setVolume,setLevel,setSeason,trackName:()=> (seasonalTracks[season]||tracks[Math.floor(bar/48)%tracks.length]).name};})();
+let previewState=null;
+function preview(v,kind){endPreview();stop();previewState={season,seasonBar,bar,volume,style,level};bar=0;seasonBar=0;start(v,'soft',1,kind)}
+function endPreview(){if(!previewState)return;stop();({season,seasonBar,bar,volume,style,level}=previewState);previewState=null;setVolume(volume)}
+return {start,stop,preview,endPreview,setVolume,setLevel,setSeason,trackName:()=> (seasonalTracks[season]||tracks[Math.floor(bar/48)%tracks.length]).name};})();
