@@ -56,3 +56,11 @@ Pause/Weiter und Neu linksbündig mit zusätzlichem Abstand; Textauswahl im Spie
 - Belohnungsvorschau auch vor dem Freischalten; ungespeicherte Eingaben werden nur angezeigt, nicht gespeichert.
 - Vier musikalische Arrangements im Wechsel, dynamischer Modus weiterhin ab Level 6 rhythmischer. Original erzeugter humorvoller Game-Over-Sound, bei neuem Rekord kurze Fanfare.
 - Spielmechanik, Steuerung und Geschwindigkeit unverändert.
+
+## v0.4.8
+Punkte-Auszeichnungen: 10.000, 40.000, 80.000 und 175.000 Punkte in einer Runde (persönlicher Rekord). Alte Punkte-Auszeichnungen werden am neuen Ziel gemessen; nicht mehr ausreichende Freischaltungen werden zurückgesetzt. Medien-Zuordnungen und übrige Statistiken bleiben unverändert.
+
+## v0.5
+- Persönliche Weihnachtsbegrüßung in der Geschenk-Werkstatt speichern und ansehen. Beim ersten Öffnen nach Update bzw. Geschenkimport erscheint die Begrüßung einmal. Geschenkexport enthält den Text, Backup zusätzlich den Anzeigestatus. Alte Pakete bleiben importierbar (Standardbegrüßung). Fortschrittsreset erhält die Begrüßung.
+- Vier eigenständige saisonale Arrangements: Weihnachten, Geburtstag, Silvester/Neujahr und Ostern. Automatische Datumswahl; saisonale Grüße und Musik gemeinsam abschaltbar. Normale Playlist bleibt unverändert.
+- Kein Familienfinale.
