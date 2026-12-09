@@ -67,3 +67,6 @@ Punkte-Auszeichnungen: 10.000, 40.000, 80.000 und 175.000 Punkte in einer Runde 
 
 ## v0.5.1 – Saison-Test
 Werkstatt: zehn schnelle Footer-Tipps, dann Saison- und Musiktest. Anhören spielt das gewählte Arrangement auch bei deaktivierter Spielmusik; Stop beendet die Vorschau. Simulation aktiviert die saisonale Gestaltung und bei eingeschalteter Spielmusik das Arrangement. Gespielte Runden zählen normal; keine Änderung des Systemdatums. Tatsächliches Datum verwenden oder App neu laden beendet die Simulation. Testmodus wird nicht gespeichert/exportiert.
+
+## v0.5.2 – Expertenmodus
+In Einstellungen optional zusätzlich zu Klassisch/Entspannt aktivieren. Erst ab neuer Runde. Alle 180 Sekunden aktiver Spielzeit 1–2 neue Reihen mit je 1–3 zufälligen Lücken. Countdown mit Warnung in den letzten 10 Sekunden. Pausen zählen nicht. Der aktive Stein wird mit dem Stapel angehoben; wenn belegte Reihen oben herausgeschoben würden, endet das Spiel. Keine Gratispunkte für hinzugefügte Reihen. Gemeinsame Erfolge und Highscores, Expert-Kennzeichnung in neuen Rekorden. Timer wird mit dem Spielstand gespeichert.

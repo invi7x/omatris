@@ -30,3 +30,5 @@ aside{background:var(--stage-lcd,var(--lcd))}
 #welcome{text-align:center;border:1px solid #c6a66a;background:linear-gradient(155deg,#344a32,#202d24);color:#f5efd9;max-width:min(420px,90vw);padding:24px;border-radius:20px}#welcomeBody{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;text-align:left}#welcome h2{color:#f4d28a}.welcomeornament{font-size:30px;color:#e8c879;letter-spacing:8px}#welcomeClose{width:100%;margin-top:12px}#welcomeText{width:100%;box-sizing:border-box}
 
 #seasonTest select{width:100%;padding:10px;border-radius:8px;font:inherit;background:#17251a;color:#eff4df} #seasonTestStatus{min-height:1.2em}
+
+#pressure{font-size:.72rem;font-weight:bold;line-height:1.2;color:inherit}#pressure.pressure-warning{color:#8c250f;background:#ffe0a2;border-radius:4px;padding:3px}#pressure[hidden]{display:none!important}
