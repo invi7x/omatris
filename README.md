@@ -50,3 +50,9 @@ Pause/Weiter und Neu linksbündig mit zusätzlichem Abstand; Textauswahl im Spie
 - Tasten: links, drehen, rechts; Falltaste unverändert.
 - Dezente Spielfeldpalette und Level-Leuchte bei Level 5, 10, 15 usw.
 - Werkstatt: 10 schnelle Berührungen in 3 Sekunden, maximal 600 ms zwischen Berührungen.
+
+## v0.4.7
+- Werkstatt: 10 schnelle Footer-Tipps, dann Spielfortschritt zurücksetzen (Bestätigung erforderlich). Vorher vollständiges Backup empfohlen. Fotos, Stimmen, Texte und Einstellungen bleiben bestehen. Andere offene OMATRIS-Tabs vorher schließen.
+- Belohnungsvorschau auch vor dem Freischalten; ungespeicherte Eingaben werden nur angezeigt, nicht gespeichert.
+- Vier musikalische Arrangements im Wechsel, dynamischer Modus weiterhin ab Level 6 rhythmischer. Original erzeugter humorvoller Game-Over-Sound, bei neuem Rekord kurze Fanfare.
+- Spielmechanik, Steuerung und Geschwindigkeit unverändert.
